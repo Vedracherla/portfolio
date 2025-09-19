@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vedanth Racherla's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" role="banner">
+    <div class="logo">Vedanth Racherla's Portfolio</div>
+    <nav role="navigation" class="nav">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#coding">Coding Profiles</a></li>
+        <li><a href="#connect">Connect With Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="section hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I'm Vedanth Racherla</h1>
+          <p>
+            I'm a fast and disciplined learner. I try to finish my tasks on time 
+            and maintain a positive attitude. Also, I tend to adapt to new challenges 
+            and opportunities to continuously learn and grow.
+          </p>
+        </div>
+        <div class="hero-image">
+          <img src="pfp.jpeg" alt="Vedanth Racherla" class="profile-photo"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-container">
+        <div class="box">
+          <h3>Education</h3>
+          <p>B.Tech, CMR Institute of Technology, Hyderabad</p>
+          <p>CSE — CGPA: <strong>7.61</strong></p>
+        </div>
+        <div class="box">
+          <h3>Skills</h3>
+          <p>Java · Python · C</p>
+          <p>HTML · CSS · JavaScript</p>
+          <p>MySQL</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Sticky Notes</h3>
+          <p>A web app to manage personal notes like sticky memos.</p>
+          <a class="link" href="https://github.com/Vedracherla/Sticky-Notes" target="_blank">GitHub →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Resume Generator</h3>
+          <p>Generates resumes dynamically based on user inputs.</p>
+          <a class="link" href="https://github.com/Vedracherla/Resume-Generator" target="_blank">GitHub →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Coding Profiles -->
+    <section id="coding" class="section coding">
+      <h2 class="section-title">Coding Profiles</h2>
+      <div class="profiles-grid">
+        <a class="profile" href="https://www.geeksforgeeks.org/user/22r01a1bun/" target="_blank">
+          <img src="https://www.geeksforgeeks.org/favicon.ico" alt="GeeksforGeeks"/>
+          <span>GeeksforGeeks</span>
+        </a>
+        <a class="profile" href="https://leetcode.com/u/vedracherla/" target="_blank">
+          <img src="https://leetcode.com/favicon.ico" alt="LeetCode"/>
+          <span>LeetCode</span>
+        </a>
+        <a class="profile" href="https://www.codechef.com/users/vedracherla" target="_blank">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.akLd00A7PxAlv3QLaOdnaQHaC3?pid=Api&rs=1&c=1&qlt=95&w=273&h=105" alt="CodeChef"/>
+          <span>CodeChef</span>
+        </a>
+        <a class="profile" href="https://www.hackerrank.com/profile/22r01a05p8" target="_blank">
+          <img src="https://repository-images.githubusercontent.com/158023635/8d12bc80-fd39-11ea-9ba3-7466d315e281" alt="HackerRank"/>
+          <span>HackerRank</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Connect With Me -->
+    <section id="connect" class="section connect">
+      <h2 class="section-title">Connect With Me</h2>
+      <div class="connect-icons">
+        <a href="https://github.com/Vedracherla" target="_blank">
+          <img src="https://github.githubassets.com/favicons/favicon.png" alt="GitHub"/>
+        </a>
+        <a href="https://www.linkedin.com/in/vedanth-racherla-a581b5286/" target="_blank">
+          <img src="https://static.licdn.com/scds/common/u/images/logos/favicons/v1/favicon.ico" alt="LinkedIn"/>
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+      <h2>Contact Me</h2>
+      <form id="contact-form" action="https://formspree.io/f/xeolyard" method="POST" class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Vedanth Racherla. All rights reserved.</p>
+  </footer>
+</body>
+</html>
